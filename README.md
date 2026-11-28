@@ -1,4 +1,4 @@
-# Lab 3 - Nguyen Lam Nguyen Truong - 77482503646
+# Lab 3 Nguyen Lam Nguyen Truong 77482503646 repo bo nhan
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
